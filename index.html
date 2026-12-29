@@ -7,15 +7,15 @@
 <meta name="theme-color" content="#080b08">
 <title>JABZILLA | The Science Behind Peptides</title>
 <style>
-:root{--bg:#080b08;--panel:#111711;--green:#b5ff28;--muted:#a7b0a4;--line:#293329;--white:#f4f7f1}
+:root{--bg:#080b08;--panel:#111711;--green:#b5ff28;--purple:#c52cff;--orange:#ff8a19;--muted:#a7b0a4;--line:#293329;--white:#f4f7f1}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}
 body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,Arial,sans-serif;line-height:1.65}
 a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
 header{position:sticky;top:0;z-index:10;background:#080b08ed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;min-height:72px}
-.logo{font-size:1.65rem;font-weight:950;letter-spacing:.09em;color:var(--green)}
+.logo{display:flex;align-items:center}.logo img{display:block;width:190px;height:64px;object-fit:contain;object-position:left center}
 .navlinks{display:flex;gap:23px;color:#d2d9cf;font-size:.9rem}.navlinks a:hover,.textlink{color:var(--green)}
-.hero{padding:100px 0 82px;background:radial-gradient(ellipse at 82% 38%,#29491a 0,transparent 34%),linear-gradient(120deg,#080b08,#101710 65%,#080b08);border-bottom:1px solid var(--line)}
+.hero{padding:54px 0 82px;background:radial-gradient(ellipse at 82% 38%,#29491a 0,transparent 34%),radial-gradient(ellipse at 8% 20%,#351044 0,transparent 30%),linear-gradient(120deg,#080b08,#101710 65%,#080b08);border-bottom:1px solid var(--line)}.hero-brand{display:block;width:min(470px,88%);max-height:430px;object-fit:contain;margin:0 auto 30px;filter:drop-shadow(0 12px 32px #8bff2440)}
 .eyebrow{color:var(--green);font-size:.76rem;font-weight:850;letter-spacing:.2em;text-transform:uppercase}
 h1{font-size:clamp(3rem,8vw,6.5rem);line-height:.98;letter-spacing:-.055em;max-width:850px;margin:18px 0}
 h1 span,.green{color:var(--green)}.hero p{max-width:650px;color:#c0c9bc;font-size:1.12rem}
@@ -40,13 +40,13 @@ h1 span,.green{color:var(--green)}.hero p{max-width:650px;color:#c0c9bc;font-siz
 .footer{border-top:1px solid var(--line);padding:35px 0;color:var(--muted);font-size:.85rem}
 .footer strong{color:var(--green)}
 @media(max-width:760px){.navlinks{gap:12px;font-size:.78rem}.cards{grid-template-columns:1fr 1fr}.cols{grid-template-columns:1fr}.hero{padding:72px 0 58px}.bandinner{display:block}.bandinner .btn{margin-top:18px}}
-@media(max-width:500px){.navlinks{gap:10px}.navlinks a:nth-child(2){display:none}.cards{grid-template-columns:1fr}.logo{font-size:1.35rem}}
+@media(max-width:500px){.navlinks{gap:10px}.navlinks a:nth-child(2){display:none}.cards{grid-template-columns:1fr}.logo img{width:132px;height:52px}.hero{padding-top:38px}.hero-brand{width:min(390px,96%);margin-bottom:24px}}
 </style>
 </head>
 <body>
-<header><div class="wrap nav"><a class="logo" href="#top" aria-label="JABZILLA home">JABZILLA</a><nav class="navlinks" aria-label="Main navigation"><a href="#learn">Learn</a><a href="#research">Research</a><a href="#safety">Safety</a><a href="#faq">FAQ</a><a href="#about">About</a></nav></div></header>
+<header><div class="wrap nav"><a class="logo" href="#top" aria-label="JABZILLA home"><img src="jabzilla-wordmark.png" alt="JABZILLA"></a><nav class="navlinks" aria-label="Main navigation"><a href="#learn">Learn</a><a href="#research">Research</a><a href="#safety">Safety</a><a href="#faq">FAQ</a><a href="#about">About</a></nav></div></header>
 <main id="top">
-<section class="hero"><div class="wrap"><div class="eyebrow">Independent peptide education</div><h1>THE SCIENCE<br>BEHIND <span>PEPTIDES.</span></h1><p>Clear, accessible education to help you understand peptide science, explore published research and ask better-informed questions about health and safety.</p><div class="actions"><a class="btn primary" href="#learn">EXPLORE THE SCIENCE</a><a class="btn secondary" href="#about">WHAT IS JABZILLA?</a></div><p class="notice">Education first. Evidence matters. Your health comes first.</p></div></section>
+<section class="hero"><div class="wrap"><img class="hero-brand" src="jabzilla-logo.png" alt="JABZILLA monster mascot logo"><div class="eyebrow">Independent peptide education</div><h1>THE SCIENCE<br>BEHIND <span>PEPTIDES.</span></h1><p>Clear, accessible education to help you understand peptide science, explore published research and ask better-informed questions about health and safety.</p><div class="actions"><a class="btn primary" href="#learn">EXPLORE THE SCIENCE</a><a class="btn secondary" href="#about">WHAT IS JABZILLA?</a></div><p class="notice">Education first. Evidence matters. Your health comes first.</p></div></section>
 <section class="section wrap" id="learn"><div class="eyebrow">Start here</div><h2>Knowledge is power.</h2><p class="intro">Whether you're completely new to peptides or already reading scientific papers, start with reliable foundations and work your way forward.</p><div class="cards">
 <article class="card"><div class="num">01 / THE BASICS</div><h3>What are peptides?</h3><p>Learn what peptides are, how amino acids form them and the many roles they play in living systems.</p></article>
 <article class="card" id="research"><div class="num">02 / THE EVIDENCE</div><h3>Understanding research</h3><p>Explore study types, evidence quality, limitations and how to assess scientific claims critically.</p></article>
