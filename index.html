@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="JABZILLA is an independent peptide education hub exploring peptide science, published research, safety and regulation.">
+<meta name="theme-color" content="#080b08">
+<title>JABZILLA | The Science Behind Peptides</title>
+<style>
+:root{--bg:#080b08;--panel:#111711;--green:#b5ff28;--muted:#a7b0a4;--line:#293329;--white:#f4f7f1}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,Arial,sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#080b08ed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;min-height:72px}
+.logo{font-size:1.65rem;font-weight:950;letter-spacing:.09em;color:var(--green)}
+.navlinks{display:flex;gap:23px;color:#d2d9cf;font-size:.9rem}.navlinks a:hover,.textlink{color:var(--green)}
+.hero{padding:100px 0 82px;background:radial-gradient(ellipse at 82% 38%,#29491a 0,transparent 34%),linear-gradient(120deg,#080b08,#101710 65%,#080b08);border-bottom:1px solid var(--line)}
+.eyebrow{color:var(--green);font-size:.76rem;font-weight:850;letter-spacing:.2em;text-transform:uppercase}
+h1{font-size:clamp(3rem,8vw,6.5rem);line-height:.98;letter-spacing:-.055em;max-width:850px;margin:18px 0}
+h1 span,.green{color:var(--green)}.hero p{max-width:650px;color:#c0c9bc;font-size:1.12rem}
+.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}
+.btn{padding:12px 19px;border-radius:5px;font-weight:850;display:inline-block}
+.primary{background:var(--green);color:#10150c}.secondary{border:1px solid #65715f;color:#f4f7f1}
+.notice{font-size:.8rem!important;color:#9ba697!important;margin-top:22px}
+.section{padding:72px 0}.section h2{font-size:clamp(2rem,4vw,3.1rem);line-height:1.1;margin:8px 0 14px}
+.intro{max-width:720px;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:30px}
+.card,.panel{background:var(--panel);border:1px solid var(--line);padding:23px;border-radius:8px}
+.card{min-height:190px}.num{color:var(--green);font-weight:900;font-size:.8rem;letter-spacing:.1em}
+.card h3{margin:13px 0 7px}.card p,.panel p,.panel li{margin-top:0;color:var(--muted);font-size:.94rem}
+.band{background:#121b10;border-block:1px solid #304329;padding:42px 0}
+.bandinner{display:flex;justify-content:space-between;align-items:center;gap:25px}
+.band h2{margin:0;font-size:clamp(1.7rem,4vw,2.7rem)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:start}
+.panel ul{padding-left:20px}.panel li{margin-bottom:8px}
+.faq details{padding:17px 0;border-bottom:1px solid var(--line)}
+.faq summary{font-weight:750;cursor:pointer}.faq details p{color:var(--muted);max-width:800px}
+.contact a{color:var(--green);text-decoration:underline;text-underline-offset:3px}
+.footer{border-top:1px solid var(--line);padding:35px 0;color:var(--muted);font-size:.85rem}
+.footer strong{color:var(--green)}
+@media(max-width:760px){.navlinks{gap:12px;font-size:.78rem}.cards{grid-template-columns:1fr 1fr}.cols{grid-template-columns:1fr}.hero{padding:72px 0 58px}.bandinner{display:block}.bandinner .btn{margin-top:18px}}
+@media(max-width:500px){.navlinks{gap:10px}.navlinks a:nth-child(2){display:none}.cards{grid-template-columns:1fr}.logo{font-size:1.35rem}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="logo" href="#top" aria-label="JABZILLA home">JABZILLA</a><nav class="navlinks" aria-label="Main navigation"><a href="#learn">Learn</a><a href="#research">Research</a><a href="#safety">Safety</a><a href="#faq">FAQ</a><a href="#about">About</a></nav></div></header>
+<main id="top">
+<section class="hero"><div class="wrap"><div class="eyebrow">Independent peptide education</div><h1>THE SCIENCE<br>BEHIND <span>PEPTIDES.</span></h1><p>Clear, accessible education to help you understand peptide science, explore published research and ask better-informed questions about health and safety.</p><div class="actions"><a class="btn primary" href="#learn">EXPLORE THE SCIENCE</a><a class="btn secondary" href="#about">WHAT IS JABZILLA?</a></div><p class="notice">Education first. Evidence matters. Your health comes first.</p></div></section>
+<section class="section wrap" id="learn"><div class="eyebrow">Start here</div><h2>Knowledge is power.</h2><p class="intro">Whether you're completely new to peptides or already reading scientific papers, start with reliable foundations and work your way forward.</p><div class="cards">
+<article class="card"><div class="num">01 / THE BASICS</div><h3>What are peptides?</h3><p>Learn what peptides are, how amino acids form them and the many roles they play in living systems.</p></article>
+<article class="card" id="research"><div class="num">02 / THE EVIDENCE</div><h3>Understanding research</h3><p>Explore study types, evidence quality, limitations and how to assess scientific claims critically.</p></article>
+<article class="card" id="safety"><div class="num">03 / SAFETY FIRST</div><h3>Risks & regulation</h3><p>Understand uncertainty, potential adverse effects, product quality and the role of medicines regulation.</p></article>
+</div></section>
+<section class="band"><div class="wrap bandinner"><div><div class="eyebrow">Cut through the noise</div><h2>Curiosity deserves good evidence.</h2></div><a class="btn primary" href="#research-guide">HOW TO READ RESEARCH</a></div></section>
+<section class="section wrap cols" id="research-guide"><div><div class="eyebrow">Research guide</div><h2>Read beyond the headline.</h2><p class="intro">A study result is only one piece of the picture. Before accepting a claim, look at who was studied, what was measured and whether the findings have been independently repeated.</p></div><div class="panel"><h3>Questions worth asking</h3><ul><li>Was the research conducted in cells, animals or humans?</li><li>Was it a controlled trial, observational study or review?</li><li>How many participants were included, and for how long?</li><li>Were meaningful benefits and harms both reported?</li><li>Has the work been peer-reviewed and replicated?</li></ul></div></section>
+<section class="section wrap cols" id="about"><div><div class="eyebrow">About JABZILLA</div><h2>Big questions.<br><span class="green">Clear information.</span></h2><p class="intro">JABZILLA is an independent educational project for everyone interested in peptide science. Our aim is to make complex topics easier to understand without hype, miracle claims or confusing jargon.</p></div><div class="panel"><h3>Our principles</h3><ul><li>Evidence-led explanations and transparent sources.</li><li>Clear separation between established findings and early-stage research.</li><li>Honest discussion of uncertainty, side effects and safety.</li><li>No personalised dosing, prescribing or promotion of unapproved medicines.</li></ul></div></section>
+<section class="section wrap faq" id="faq"><div class="eyebrow">Quick answers</div><h2>Frequently asked questions.</h2>
+<details><summary>Are all peptides medicines?</summary><p>No. Peptides are a broad group of molecules. Some peptide-based medicines are authorised for specific uses, while many substances discussed online are experimental or not authorised as medicines.</p></details>
+<details><summary>Does a research result mean a product is proven to work?</summary><p>No. Findings from laboratory or animal studies do not establish safety or effectiveness in people. Human clinical evidence and regulatory assessment matter.</p></details>
+<details><summary>Can JABZILLA tell me what dose to take?</summary><p>No. This site provides general education, not individual treatment or dosing advice. Speak with a qualified healthcare professional about personal medical decisions.</p></details>
+<details><summary>How do I check whether a claim is reliable?</summary><p>Look for the original research, identify the type of study, check its limitations and compare the claim with guidance from recognised health and medicines authorities.</p></details>
+</section>
+<section class="section wrap"><div class="panel"><div class="eyebrow">Important information</div><h2>Education, not medical advice.</h2><p>Content on this website is for general educational purposes only. It is not a substitute for advice, diagnosis or treatment from a qualified healthcare professional. Some products marketed online as research peptides may be unapproved, inadequately tested, contaminated or unsafe for human use. Do not use research chemicals for self-treatment. Always speak with a qualified healthcare professional about medical decisions.</p></div></section>
+<section class="section wrap contact"><div class="eyebrow">Get in touch</div><h2>Questions or suggestions?</h2><p class="intro">Have a topic you'd like JABZILLA to explain? Send a message through your preferred social channel, or add your official contact email here before publishing.</p><p><strong>Contact email:</strong> <span class="green">Add your email address before launch</span></p></section>
+</main>
+<footer class="footer"><div class="wrap"><strong>JABZILLA</strong> · The science behind peptides.<br>Independent education. Evidence over hype.<br><small>© 2026 JABZILLA. Educational content only.</small></div></footer>
+</body></html>
